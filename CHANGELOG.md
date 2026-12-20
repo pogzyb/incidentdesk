@@ -4,6 +4,8 @@ What changed for the people who use IncidentDesk: on-call engineers, support and
 
 ## Unreleased
 
+- Customer-facing incidents are raised one priority level at night and on weekends too.
+- Customer-facing critical incidents opened during maintenance now get P2.
 - Check the running IncidentDesk version with `incidentdesk --version`.
 
 ## 1.4.0
